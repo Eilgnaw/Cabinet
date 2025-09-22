@@ -1,0 +1,5 @@
+app_default.config
+.build
+dist
+monitor.log
+.DS_Store
